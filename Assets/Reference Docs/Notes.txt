@@ -1,0 +1,25 @@
+For multiple windows - customtkinter:
+https://felipetesc.github.io/CtkDocs/#/multiple_frames
+
+multi-threading (to  help with doing something in the background)
+https://www.youtube.com/watch?v=A9mxZGV_zmI
+https://www.youtube.com/watch?v=apACNr7DC_s
+
+
+https://www.youtube.com/watch?v=KdoOm3xo8X0#:~:text=Tkinter%20-%20GUI%20Example%20Multiple%20Display,.com/PMi...
+https://www.youtube.com/watch?v=PHKAColuq-M
+
+Application Example
+https://www.youtube.com/watch?v=SF-enJWjekY
+
+Some Notes on Classes:
+- __init__ method is called everytime you create a new instance (object) of a class. (It's a constructor)
+- The self parameter just refers to a specific instance of the object itself. It does not need to be called 'self', but doing so is a very popular convention.
+- Special Methods (Dunder)
+
+Multithreading - running multiple pieces of code at the same time
+https://www.youtube.com/watch?v=eg8u-Vc19nw
+
+Possible splash vid
+https://www.youtube.com/watch?v=oZzDyo1CukI
+https://www.youtube.com/watch?v=lmbonfeqsGg

@@ -1,14 +1,16 @@
 """--------------------------------------------------------------
-
 Author: Mfundo Tshabalala
-
 --------------------------------------------------------------"""
 
 # imports
-import lib.modules.test_module as testMod
+import lib.GUI.GUI as GUI
+
 
 def main():
-    testMod.printer()
 
+    app = GUI.App()
+    app.mainloop() 
+
+# The below code is there such that if this script is imported in another script, main won't execute.
 if __name__ == '__main__':
     main()
